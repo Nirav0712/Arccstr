@@ -1,8 +1,8 @@
-[![Crates.io](https://img.shields.io/crates/v/arccstr.svg)](https://crates.io/crates/arccstr)
-[![Documentation](https://docs.rs/arccstr/badge.svg)](https://docs.rs/arccstr/)
-[![codecov](https://codecov.io/gh/jonhoo/arccstr/graph/badge.svg?token=u9prymEBhI)](https://codecov.io/gh/jonhoo/arccstr)
+# arccstr
 
-Thread-safe reference-counted null-terminated strings.
+Thread-safe, reference-counted null-terminated immutable Rust strings.
+
+## Overview
 
 This crate provides a space efficient mechanism for storing immutable strings.
 The best illustration of this is to go over the alternatives:
@@ -73,6 +73,12 @@ use arccstr::ArcCStr;
 let s = ArcCStr::try_from("foobar").unwrap();
 ```
 
+## Usage
+
 See the [`ArcCStr`][arc] documentation for more details.
 
 [arc]: struct.ArcCStr.html
+
+## License
+
+Apache-2.0. See [LICENSE](LICENSE).
